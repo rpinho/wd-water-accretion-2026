@@ -1,5 +1,7 @@
 # Pre-Registered Hierarchical Bayesian Test of Water-Rich Planetesimal Accretion vs. Dry Asynchronous Declining-Phase Settling in Polluted White Dwarfs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165028.svg)](https://doi.org/10.5281/zenodo.25165028)
+
 A pre-registered, three-model reanalysis of **`N = 47`** clean metal-polluted white dwarfs (`14` hot radiative DAs, `1` cool DA, `32` DBs) from the **Polluted White Dwarf Database (PEWDD, February 2026 release)** paired with **Koester (2020)** and **Koester (2013)** diffusion-timescale grids, testing whether apparent photospheric oxygen excesses reflect genuine $\text{H}_2\text{O}$-rich planetesimal accretion or **dry asynchronous declining-phase settling** ($\tau_{\rm O} > \tau_{\rm Fe}$).
 
 ---
@@ -103,3 +105,12 @@ uv run --with numpy --with scipy --with pytest pytest -v
 uv run --with numpy --with scipy python -m src.run_unblinded
 uv run --with numpy --with scipy python -m src.grief_checks
 ```
+
+---
+
+## Citation
+
+If you use this code, protocol, or analysis, please cite the archived Zenodo record (see [`CITATION.cff`](CITATION.cff)):
+
+> Pinho, R. (2026). *Pre-Registered Hierarchical Bayesian Test of Water-Rich Planetesimal Accretion vs. Dry Asynchronous Declining-Phase Settling in Polluted White Dwarfs* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25165028 (Concept DOI: https://doi.org/10.5281/zenodo.25165027)
+
