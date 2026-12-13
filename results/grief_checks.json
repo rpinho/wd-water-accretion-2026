@@ -1,0 +1,130 @@
+{
+  "subgroups": {
+    "db_only_qFe1.0": {
+      "n": 32,
+      "ln_bf_10": -0.12213335689938276,
+      "pi_wet_mean": 0.22470752031812066,
+      "n_pwet_gt_09": 0
+    },
+    "db_only_qFe0.25": {
+      "n": 32,
+      "ln_bf_10": 4.412739325464202,
+      "pi_wet_mean": 0.5050431355477415,
+      "n_pwet_gt_09": 4
+    },
+    "hot_da_only_qFe1.0": {
+      "n": 14,
+      "ln_bf_10": 24.797461845302884,
+      "pi_wet_mean": 0.3667645984484363,
+      "n_pwet_gt_09": 2
+    }
+  },
+  "jackknife_top_hot_das": {
+    "minus_WD1647_qFe1.0": {
+      "n": 46,
+      "ln_bf_10": 9.337111257678416,
+      "pi_wet_mean": 0.21004928634291656
+    },
+    "minus_GALEX1931_qFe1.0": {
+      "n": 46,
+      "ln_bf_10": 14.100008323044648,
+      "pi_wet_mean": 0.21005131638780897
+    },
+    "minus_BOTH_qFe1.0": {
+      "n": 45,
+      "ln_bf_10": -1.1158373736049043,
+      "pi_wet_mean": 0.13911173665799187
+    },
+    "minus_BOTH_qFe0.25": {
+      "n": 45,
+      "ln_bf_10": 3.714032828028081,
+      "pi_wet_mean": 0.40171944763087386
+    }
+  },
+  "galex_1931_all_papers": [
+    {
+      "star": "GALEX 1931+0117",
+      "paper": "Melis 2011",
+      "teff": 23470.0,
+      "O": -3.68,
+      "O_err": 0.1,
+      "Mg": -4.1,
+      "Si": -4.35,
+      "Fe": -4.1,
+      "f_o_ex_ss": 0.3133,
+      "z_o_ss": 1.361
+    },
+    {
+      "star": "GALEX 1931+0117",
+      "paper": "Vennes 2011",
+      "teff": 20890.0,
+      "O": -3.62,
+      "O_err": 0.05,
+      "Mg": -4.42,
+      "Si": -4.24,
+      "Fe": -4.43,
+      "f_o_ex_ss": 0.6004,
+      "z_o_ss": 5.333
+    },
+    {
+      "star": "GALEX J1931+0117",
+      "paper": "Vennes 2010",
+      "teff": 20890.0,
+      "O": -3.62,
+      "O_err": 0.04,
+      "Mg": -4.15,
+      "Si": -4.19,
+      "Fe": -4.53,
+      "f_o_ex_ss": 0.5511,
+      "z_o_ss": 7.612
+    }
+  ],
+  "full_with_melis2011_swap": {
+    "ln_bf_10": 14.123362607395038,
+    "pi_wet_mean": 0.21117479574546616,
+    "n_stars_p_wet_gt_09": 1
+  },
+  "combined_melis2011_plus_sigma_o": {
+    "melis2011_plus_sigmaO_0.10dex": {
+      "ln_bf_10": 8.37304450598721,
+      "pi_wet_mean": 0.19057006484906466,
+      "n_stars_p_wet_gt_09": 1
+    },
+    "melis2011_plus_sigmaO_0.15dex": {
+      "ln_bf_10": 4.749160240632975,
+      "pi_wet_mean": 0.17796295195184678,
+      "n_stars_p_wet_gt_09": 1
+    }
+  },
+  "pewdd_vs_koester_tabulated_tau_comparison": {
+    "n_total": 23,
+    "n_da": 4,
+    "n_db": 19,
+    "contains_WD1647": false,
+    "all_23_koester_ov1_ln_bf_10": -0.3644782056280462,
+    "all_23_pewdd_tau_ln_bf_10": 6.625640723986741,
+    "db_19_koester_ov1_ln_bf_10": 0.2817057858018046,
+    "db_19_pewdd_tau_ln_bf_10": 8.477439252426203,
+    "db_19_median_tauO_over_tauFe_koester": 2.3711028907552696,
+    "db_19_median_tauO_over_tauFe_pewdd": 1.5739828644662166,
+    "db_19_pewdd_spearman_f_vs_tau_fe_rho": 0.6631578947368422,
+    "db_19_pewdd_spearman_f_vs_tau_fe_p": 0.001968415958236449
+  },
+  "wd1647_co_check": {
+    "star": "WD 1647+375",
+    "paper": "Sahu 2025",
+    "has_pewdd_tabulated_tau": false,
+    "f_o_ex_ss_FeO": 0.8713785428468953,
+    "f_h2o_ss_FeO": 0.7539985198322762,
+    "f_o_ex_ss_FeO_minus_CO": 0.7020336903958269,
+    "f_h2o_ss_FeO_minus_CO": 0.5617924041784844
+  },
+  "db_teff_selection_audit": {
+    "rho_f_o_ex_vs_teff": -0.5373052335928279,
+    "p_f_o_ex_vs_teff": 0.001518823326567895,
+    "rho_logO_vs_teff": 0.12312064539787314,
+    "p_logO_vs_teff": 0.5020122855448765,
+    "rho_logFe_vs_teff": 0.39772623253255834,
+    "p_logFe_vs_teff": 0.024178863799906268
+  }
+}

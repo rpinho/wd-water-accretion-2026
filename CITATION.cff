@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+title: "Pre-Registered Hierarchical Bayesian Test of Water-Rich Planetesimal Accretion vs. Dry Asynchronous Declining-Phase Settling in Polluted White Dwarfs"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/wd-water-accretion-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A pre-registered, three-model reanalysis of N = 47 clean metal-polluted white
+  dwarfs (14 hot radiative DAs, 1 cool DA, 32 DBs) from the Polluted White Dwarf
+  Database (PEWDD, February 2026 release, after excluding -1 upper-limit
+  sentinels) paired with Koester (2020) and Koester (2013) diffusion-timescale
+  grids, testing whether apparent oxygen excesses reflect intrinsic H2O-rich
+  planetesimal accretion or dry asynchronous declining-phase settling. Calibrated
+  pre-unblinding on 4,500 synthetic trials (3,000 dry steady/async nulls + 1,500
+  wet+async injections): Model B (hierarchical Bayesian marginalizing declining
+  phase phi = t_dec / tau_Fe) achieves 0/3,000 (0.000%) dry-null FPR at
+  ln BF_10 > 5.0 and 100.0% TPR on strong wet+async injections, whereas naive
+  steady-state stoichiometry (Model A) suffers 21.6%-99.2% FPR under dry
+  declining-phase settling. Unblinded results yield a two-component resolution
+  with an explicit DB diffusion-model caveat: (1) pure dry asynchronous settling
+  across all polluted WDs is falsified (full sample ln BF_10 = +24.97; +14.12
+  under the GALEX 1931+0117 Melis 2011 swap; +8.37 combined with +0.10 dex
+  oxygen-error inflation; +4.75 under combined Melis 2011 + 0.15 dex), anchored
+  by hot radiative DA WD 1647+375 (Teff = 22,040 K, f_H2O = 75.4% / 56.2% minus
+  CO, +5.25 sigma, log BF = +17.19, immune to declining-phase settling), with
+  positive controls GD 61 (f_H2O = 17.0%, phi_min = 1.66 tau_Fe) and WD 1425+540
+  (f_H2O = 58.8% / 42.0% minus CO, phi_min = 4.10 tau_Fe); (2) under Koester
+  (2020) ov=1.0, the DB-only sample (N = 32) is indistinguishable from dry
+  asynchronous settling (ln BF_10 = -0.12; strict_koester2020_in_grid N = 40
+  gives -0.68) and exhibits a 3.6 sigma correlation between steady-state oxygen
+  excess F_O_ex and log10(tau_Fe) (Spearman rho = +0.595, p = 3.32e-4) driven by
+  Fe depletion in cooler, longer-tau_Fe DBs; (3) substituting PEWDD/MWDD
+  literature-tabulated DB timescales (median tau_O/tau_Fe = 1.574 vs Koester
+  2.371) on the N = 19 DBs with tabulated sinking times flips the DB Bayes
+  factor from +0.28 to +8.48 while preserving the F_O_ex vs log10(tau_Fe) trend
+  (rho = +0.663, p = 1.97e-3). Directed by Ricardo Pinho; pipeline
+  implementation, calibration, statistical analysis, and independent blind
+  CLEAN_ROOM refereeing (VERDICT: ACCEPT in Round 2) were performed with AI
+  assistance; all numbers are reproduced from public PEWDD and Koester tables
+  and locked by 9 automated pytest regression tests. Not externally
+  peer-reviewed.
+keywords:
+  - white dwarfs
+  - polluted white dwarfs
+  - exoplanets
+  - water-rich planetesimals
+  - astrobiology
+  - diffusion timescales
+  - hierarchical Bayesian inference
+  - PEWDD
+  - WD 1647+375
+  - WD 1425+540
+  - GD 61
+  - open science
